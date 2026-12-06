@@ -4,6 +4,29 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Srinibash Samal - Portfolio</title>
+    <meta
+      name="description"
+      content="Srinibash Samal - Lab Data Analyst and Python developer working with clinical lab data, automation, and generative AI."
+    />
+    <meta property="og:title" content="Srinibash Samal - Portfolio" />
+    <meta
+      property="og:description"
+      content="Lab Data Analyst and Python developer working with clinical lab data, automation, and generative AI."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/profile.jpg" />
+    <noscript>
+      <style>
+        body,
+        .reveal-on-scroll,
+        footer,
+        footer .social-icons a,
+        footer .footer-text {
+          opacity: 1 !important;
+          transform: none !important;
+        }
+      </style>
+    </noscript>
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%20fill%3D%22currentColor%22%3E%3Cpath%20d%3D%22M64%2032C28.7%2032%200%2060.7%200%2096V416c0%2035.3%2028.7%2064%2064%2064H288V368c0-26.5%2021.5-48%2048-48H480V96c0-35.3-28.7-64-64-64H64zM480%20396.7V416c0%2035.3-28.7%2064-64%2064H336c-26.5%200-48-21.5-48-48V368c0-26.5%2021.5-48%2048-48h82.7L480%20396.7zM320%20352H288V480H416V352H320zM256%20176a64%2064%200%201%200%20-128%200%2064%2064%200%201%200%20128%200zM64%20128h96c8.8%200%2016%207.2%2016%2016s-7.2%2016-16%2016H64c-8.8%200-16-7.2-16-16s7.2-16%2016-16zm0%2064h96c8.8%200%2016%207.2%2016%2016s-7.2%2016-16%2016H64c-8.8%200-16-7.2-16-16s7.2-16%2016-16zm0%2064H224c8.8%200%2016%207.2%2016%2016s-7.2%2016-16%2016H64c-8.8%200-16-7.2-16-16s7.2-16%2016-16z%22%2F%3E%3C%2Fsvg%3E"
@@ -124,7 +147,7 @@
               src="assets/profile.jpg"
               alt="Srinibash Samal"
               class="hero-photo"
-              loading="lazy"
+              fetchpriority="high"
               decoding="async"
             />
           </div>
@@ -132,16 +155,29 @@
       </section>
 
       <section id="experience">
-        <h2>Work Experience</h2>
-        <p>My professional journey and roles I've held in the industry.</p>
+        <h2 aria-label="Work Experience">Work Experience</h2>
+        <p>My professional journey and the roles I've held in the industry.</p>
         <div class="experience-list">
           <div class="experience-card card-base reveal-on-scroll">
-            <div class="experience-company">IQVIA</div>
+            <div class="experience-company">
+              <a
+                href="https://www.iqvia.com/"
+                class="company-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="IQVIA website (opens in a new tab)"
+                >IQVIA
+                <i
+                  class="fa-solid fa-arrow-up-right-from-square"
+                  aria-hidden="true"
+                ></i
+              ></a>
+            </div>
             <div class="experience-details">
               <h3>Data Analyst</h3>
               <div class="experience-date-location">
                 <span
-                  ><i class="fa-regular fa-calendar-days"></i> July 2025 -
+                  ><i class="fa-regular fa-calendar-days"></i> Jul 2025 -
                   Present</span
                 >
                 <span
@@ -161,7 +197,20 @@
           </div>
 
           <div class="experience-card card-base reveal-on-scroll">
-            <div class="experience-company">Acuvate Software</div>
+            <div class="experience-company">
+              <a
+                href="https://acuvate.com/"
+                class="company-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Acuvate Software website (opens in a new tab)"
+                >Acuvate Software
+                <i
+                  class="fa-solid fa-arrow-up-right-from-square"
+                  aria-hidden="true"
+                ></i
+              ></a>
+            </div>
             <div class="experience-details">
               <h3>Software Engineer</h3>
               <div class="experience-date-location">
@@ -177,22 +226,17 @@
               <div class="experience-technologies">
                 <div class="tech-tags">
                   <span class="tech-tag">Python</span
-                  ><span class="tech-tag">Open AI</span
+                  ><span class="tech-tag">OpenAI</span
                   ><span class="tech-tag">Azure</span
-                  ><span class="tech-tag">Gen AI</span
+                  ><span class="tech-tag">Generative AI</span
                   ><span class="tech-tag">RAG</span
                   ><span class="tech-tag">LangChain</span
                   ><span class="tech-tag">GPT</span
-                  ><span class="tech-tag">MS Fabric</span>
+                  ><span class="tech-tag">Microsoft Fabric</span>
                 </div>
               </div>
-            </div>
-          </div>
 
-          <div class="experience-card card-base reveal-on-scroll">
-            <div class="experience-company">Acuvate Software</div>
-            <div class="experience-details">
-              <h3>Software Engineer Trainee</h3>
+              <h3 style="margin-top: 1.5rem">Software Engineer Trainee</h3>
               <div class="experience-date-location">
                 <span
                   ><i class="fa-regular fa-calendar-days"></i> May 2022 - Oct
@@ -206,12 +250,12 @@
               <div class="experience-technologies">
                 <div class="tech-tags">
                   <span class="tech-tag">Python</span
-                  ><span class="tech-tag">PostgerSQL</span
+                  ><span class="tech-tag">PostgreSQL</span
+                  ><span class="tech-tag">MS SQL</span
                   ><span class="tech-tag">HTML</span
                   ><span class="tech-tag">CSS</span
                   ><span class="tech-tag">JavaScript</span
-                  ><span class="tech-tag">MS SQL</span
-                  ><span class="tech-tag">Langchain</span>
+                  ><span class="tech-tag">LangChain</span>
                 </div>
               </div>
             </div>
@@ -220,8 +264,8 @@
       </section>
 
       <section id="skills">
-        <h2>Skills</h2>
-        <p>Here are some of the technologies and tools I'm proficient with:</p>
+        <h2 aria-label="Skills">Skills</h2>
+        <p>Technologies and tools I work with:</p>
         <div class="skills-grid">
           <div class="skills-category-card reveal-on-scroll">
             <h3>Languages</h3>
@@ -283,25 +327,47 @@
       </section>
 
       <section id="projects">
-        <h2>My Work</h2>
+        <h2 aria-label="My Work">My Work</h2>
         <p>
           A selection of my professional contributions and personal endeavors.
         </p>
         <div class="tabs-container">
-          <div class="tab-navigation">
+          <div
+            class="tab-navigation"
+            role="tablist"
+            aria-label="Project categories"
+          >
             <button
+              type="button"
               class="tab-button active"
+              id="tab-professional"
+              role="tab"
+              aria-selected="true"
+              aria-controls="tab-content-professional"
               data-tab-target="#tab-content-professional"
             >
-              Projects
+              Professional Projects
             </button>
-            <button class="tab-button" data-tab-target="#tab-content-personal">
+            <button
+              type="button"
+              class="tab-button"
+              id="tab-personal"
+              role="tab"
+              aria-selected="false"
+              aria-controls="tab-content-personal"
+              data-tab-target="#tab-content-personal"
+            >
               Personal Projects
             </button>
           </div>
 
           <div class="tab-content-panels">
-            <div id="tab-content-professional" class="tab-content active">
+            <div
+              id="tab-content-professional"
+              class="tab-content active"
+              role="tabpanel"
+              aria-labelledby="tab-professional"
+            >
               <div class="projects-grid">
                 <div class="project-card card-base reveal-on-scroll">
                   <div class="project-header">
@@ -353,10 +419,10 @@
                     <span class="tech-tag">Python</span
                     ><span class="tech-tag">SQL</span
                     ><span class="tech-tag">Azure</span
-                    ><span class="tech-tag">Open AI</span
+                    ><span class="tech-tag">OpenAI</span
                     ><span class="tech-tag">Azure Functions</span
                     ><span class="tech-tag">Prompt Engineering</span
-                    ><span class="tech-tag">Excell Ops</span>
+                    ><span class="tech-tag">Excel Automation</span>
                   </div>
                   <div class="project-footer">
                     <a
@@ -384,7 +450,7 @@
                   <div class="tech-tags project-tags">
                     <span class="tech-tag">Python</span
                     ><span class="tech-tag">Azure</span
-                    ><span class="tech-tag">Open AI</span
+                    ><span class="tech-tag">OpenAI</span
                     ><span class="tech-tag">GPT 4o</span
                     ><span class="tech-tag">Prompt Engineering</span
                     ><span class="tech-tag">Multilingual NLP</span
@@ -453,60 +519,102 @@
                     ><span class="tech-tag">Vega-Lite</span
                     ><span class="tech-tag">Azure Function Apps</span>
                   </div>
-                  <div class="project-footer">
-                    <a
-                      href="#"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label="GitHub"
-                      ><i class="fa-brands fa-github"></i
-                    ></a>
-                  </div>
                 </div>
               </div>
             </div>
-            <div id="tab-content-personal" class="tab-content">
+            <div
+              id="tab-content-personal"
+              class="tab-content"
+              role="tabpanel"
+              aria-labelledby="tab-personal"
+            >
               <div class="projects-grid">
                 <div class="project-card card-base reveal-on-scroll">
                   <div class="project-header">
-                    <h3>My Awesome CLI Tool</h3>
+                    <h3>odia-panji</h3>
                     <span class="project-icon"
-                      ><i class="fa-solid fa-terminal"></i
+                      ><i class="fa-solid fa-calendar-days"></i
                     ></span>
                   </div>
                   <p class="project-description">
-                    A handy command-line interface tool built with Python to
-                    automate various daily tasks and streamline workflows.
-                    Features include file organization and quick web searches.
+                    A Python package, published on PyPI, for working with the
+                    traditional Odia calendar (Panji), including conversion of
+                    traditional time units. Comes with a Streamlit web app.
                   </p>
                   <div class="tech-tags project-tags">
                     <span class="tech-tag">Python</span
-                    ><span class="tech-tag">Click</span
-                    ><span class="tech-tag">Typer</span
-                    ><span class="tech-tag">Automation</span
-                    ><span class="tech-tag">CLI</span>
+                    ><span class="tech-tag">PyPI</span
+                    ><span class="tech-tag">Streamlit</span
+                    ><span class="tech-tag">GitHub Actions</span
+                    ><span class="tech-tag">Ruff</span>
                   </div>
                   <div class="project-footer">
                     <a
-                      href="#"
+                      href="https://github.com/srinibashsamal/odia-panji"
                       target="_blank"
                       rel="noopener noreferrer"
-                      aria-label="GitHub"
+                      aria-label="odia-panji on GitHub"
                       ><i class="fa-brands fa-github"></i
+                    ></a>
+                    <a
+                      href="https://pypi.org/project/odia-panji/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style="margin-left: 0.5rem"
+                      aria-label="odia-panji on PyPI"
+                      ><i class="fa-brands fa-python"></i
                     ></a>
                   </div>
                 </div>
                 <div class="project-card card-base reveal-on-scroll">
                   <div class="project-header">
-                    <h3>Personal Portfolio v1</h3>
+                    <h3>odiatranslit</h3>
+                    <span class="project-icon"
+                      ><i class="fa-solid fa-language"></i
+                    ></span>
+                  </div>
+                  <p class="project-description">
+                    An Odia-to-Roman transliteration library supporting ISO
+                    15919, Hunterian, and ITRANS, with one-way IPA output, a
+                    CLI, tests, and a Streamlit app with live input and an
+                    English/Odia interface.
+                  </p>
+                  <div class="tech-tags project-tags">
+                    <span class="tech-tag">Python</span
+                    ><span class="tech-tag">NLP</span
+                    ><span class="tech-tag">CLI</span
+                    ><span class="tech-tag">Streamlit</span
+                    ><span class="tech-tag">PyPI</span>
+                  </div>
+                  <div class="project-footer">
+                    <a
+                      href="https://github.com/srinibashsamal/odiatranslit"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="odiatranslit on GitHub"
+                      ><i class="fa-brands fa-github"></i
+                    ></a>
+                    <a
+                      href="https://pypi.org/project/odiatranslit/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style="margin-left: 0.5rem"
+                      aria-label="odiatranslit on PyPI"
+                      ><i class="fa-brands fa-python"></i
+                    ></a>
+                  </div>
+                </div>
+                <div class="project-card card-base reveal-on-scroll">
+                  <div class="project-header">
+                    <h3>Personal Portfolio</h3>
                     <span class="project-icon"
                       ><i class="fa-solid fa-address-card"></i
                     ></span>
                   </div>
                   <p class="project-description">
-                    An earlier version of my personal portfolio website, built
-                    from scratch using plain HTML, CSS, and JavaScript. Focused
-                    on web fundamentals.
+                    This website, built from scratch with plain HTML, CSS, and
+                    JavaScript. Features a dark mode, scroll animations, and a
+                    responsive layout, with no frameworks.
                   </p>
                   <div class="tech-tags project-tags">
                     <span class="tech-tag">HTML5</span
@@ -516,19 +624,11 @@
                   </div>
                   <div class="project-footer">
                     <a
-                      href="#"
+                      href="https://github.com/srinibashsamal"
                       target="_blank"
                       rel="noopener noreferrer"
-                      aria-label="GitHub"
+                      aria-label="GitHub profile"
                       ><i class="fa-brands fa-github"></i
-                    ></a>
-                    <a
-                      href="#"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      style="margin-left: 0.5rem"
-                      aria-label="Live Demo"
-                      ><i class="fa-solid fa-link"></i
                     ></a>
                   </div>
                 </div>
@@ -539,46 +639,12 @@
       </section>
 
       <section id="contact">
-        <h2>Get in Touch</h2>
+        <h2 aria-label="Get in Touch">Get in Touch</h2>
         <p>
-          If you'd like to discuss opportunities, collaborate on a project, or
-          find out more about me? Let's connect!
+          Want to discuss opportunities, collaborate on a project, or know more
+          about me? Let's connect!
         </p>
         <div class="contact-stack reveal-on-scroll">
-          <div class="linkedin-badge-container">
-            <div class="linkedin-badge-light">
-              <div
-                class="badge-base LI-profile-badge"
-                data-locale="en_US"
-                data-size="medium"
-                data-theme="light"
-                data-type="HORIZONTAL"
-                data-vanity="srinibashsamal"
-                data-version="v1"
-              >
-                <a
-                  class="badge-base__link LI-simple-link"
-                  href="https://in.linkedin.com/in/srinibashsamal?trk=profile-badge"
-                ></a>
-              </div>
-            </div>
-            <div class="linkedin-badge-dark">
-              <div
-                class="badge-base LI-profile-badge"
-                data-locale="en_US"
-                data-size="medium"
-                data-theme="dark"
-                data-type="HORIZONTAL"
-                data-vanity="srinibashsamal"
-                data-version="v1"
-              >
-                <a
-                  class="badge-base__link LI-simple-link"
-                  href="https://in.linkedin.com/in/srinibashsamal?trk=profile-badge"
-                ></a>
-              </div>
-            </div>
-          </div>
           <div class="hero-action-buttons">
             <a href="mailto:hola2srini@gmail.com" class="hero-action-button">
               <i class="fas fa-envelope"></i> Email Me
@@ -588,7 +654,7 @@
       </section>
 
       <section id="quotes">
-        <h2>Words to Code By</h2>
+        <h2 aria-label="Words to Code By">Words to Code By</h2>
         <div class="quote-container reveal-on-scroll">
           <p class="quote-text" id="quote-text-content"></p>
           <p class="quote-author" id="quote-author-content"></p>
@@ -614,30 +680,35 @@
           <a
             href="https://linkedin.com/in/srinibashsamal"
             target="_blank"
+            rel="noopener noreferrer"
             aria-label="LinkedIn"
             ><i class="fa-brands fa-linkedin"></i
           ></a>
           <a
             href="https://github.com/srinibashsamal"
             target="_blank"
+            rel="noopener noreferrer"
             aria-label="GitHub"
             ><i class="fa-brands fa-github"></i
           ></a>
           <a
             href="https://twitter.com/srinibash_samal"
             target="_blank"
+            rel="noopener noreferrer"
             aria-label="Twitter"
             ><i class="fa-brands fa-twitter"></i
           ></a>
           <a
             href="https://instagram.com/srinibash_samal"
             target="_blank"
+            rel="noopener noreferrer"
             aria-label="Instagram"
             ><i class="fa-brands fa-instagram"></i
           ></a>
           <a
             href="https://facebook.com/sri.samal3"
             target="_blank"
+            rel="noopener noreferrer"
             aria-label="Facebook"
             ><i class="fa-brands fa-facebook-f"></i
           ></a>
@@ -645,8 +716,12 @@
         <p class="footer-text">
           © <span id="current-year"></span> Srinibash Samal · Designed and
           developed with
-          <i class="fa-solid fa-heart fa-fade" style="color: #ff0000"></i> Icons
-          by
+          <i
+            class="fa-solid fa-heart fa-fade"
+            style="color: #ff0000"
+            aria-label="love"
+          ></i
+          >. Icons by
           <a
             href="https://fontawesome.com/search?ic=free"
             target="_blank"
@@ -673,13 +748,6 @@
         </p>
       </div>
     </footer>
-
-    <script
-      src="https://platform.linkedin.com/badges/js/profile.js"
-      async
-      defer
-      type="text/javascript"
-    ></script>
     <script src="scripts.js"></script>
   </body>
 </html>

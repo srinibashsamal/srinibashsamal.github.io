@@ -443,6 +443,30 @@ section h2 + p {
   text-align: center;
   font-weight: bold;
 }
+.experience-company .company-link {
+  color: inherit;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  transition: color 0.2s ease;
+}
+.experience-company .company-link i {
+  font-size: 0.75em;
+  opacity: 0.6;
+}
+.experience-company .company-link:hover,
+.experience-company .company-link:focus-visible {
+  color: var(--accent-color);
+  text-decoration: underline;
+}
+.experience-company .company-link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
 .experience-details {
   flex-grow: 1;
   padding: 1.5rem;
@@ -683,28 +707,6 @@ section h2 + p {
   gap: 0.8rem;
   margin-bottom: 1.5rem;
   max-width: 240px;
-}
-
-.linkedin-badge-container {
-  min-height: 36px;
-  width: 100%;
-  line-height: 0;
-}
-
-.linkedin-badge-dark {
-  display: none;
-}
-:root[data-theme="dark"] .linkedin-badge-light {
-  display: none;
-}
-:root[data-theme="dark"] .linkedin-badge-dark {
-  display: flex;
-}
-:root[data-theme="light"] .linkedin-badge-light {
-  display: flex;
-}
-.linkedin-badge-container .LI-profile-badge {
-  margin-bottom: 0 !important;
 }
 
 .contact-stack .hero-action-buttons {

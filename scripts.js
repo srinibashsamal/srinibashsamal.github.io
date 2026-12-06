@@ -45,13 +45,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
       // Add rotation animation
       themeIcon.classList.add("is-rotating");
-      themeIcon.addEventListener(
-        "transitionend",
-        () => {
-          themeIcon.classList.remove("is-rotating");
-        },
-        { once: true }
-      );
+      const onRotateEnd = (e) => {
+        if (e.propertyName !== "transform") return;
+        themeIcon.classList.remove("is-rotating");
+        themeIcon.removeEventListener("transitionend", onRotateEnd);
+      };
+      themeIcon.addEventListener("transitionend", onRotateEnd);
     });
   }
 
@@ -135,6 +134,12 @@ document.addEventListener("DOMContentLoaded", () => {
             // Stagger animations for a smoother effect
             entry.target.style.transitionDelay = `${index * 50}ms`;
             entry.target.classList.add("is-visible");
+            // Clear the stagger delay so hover effects stay responsive
+            entry.target.addEventListener(
+              "transitionend",
+              () => (entry.target.style.transitionDelay = ""),
+              { once: true }
+            );
             observer.unobserve(entry.target);
           }
         });
@@ -166,6 +171,7 @@ document.addEventListener("DOMContentLoaded", () => {
             if (originalText && !h2.querySelector(".h2-typewriter-text")) {
               const textSpan = document.createElement("span");
               textSpan.className = "h2-typewriter-text";
+              textSpan.setAttribute("aria-hidden", "true");
               h2.innerHTML = "";
               h2.appendChild(textSpan);
 
@@ -196,7 +202,12 @@ document.addEventListener("DOMContentLoaded", () => {
   function initComponents() {
     // Hero typewriter
     const typeHero = () => {
-      const words = ["Software Engineer", "Python Developer", "Data Analyst"];
+      const words = [
+        "Software Engineer",
+        "Python Developer",
+        "Data Analyst",
+        "Hobbyist",
+      ];
       let wordIndex = 0,
         charIndex = 0,
         isDeleting = false;
@@ -267,9 +278,13 @@ document.addEventListener("DOMContentLoaded", () => {
     if (tabButtons.length > 0) {
       tabButtons.forEach((button) => {
         button.addEventListener("click", () => {
-          tabButtons.forEach((btn) => btn.classList.remove("active"));
+          tabButtons.forEach((btn) => {
+            btn.classList.remove("active");
+            btn.setAttribute("aria-selected", "false");
+          });
           tabContentPanels.forEach((panel) => panel.classList.remove("active"));
           button.classList.add("active");
+          button.setAttribute("aria-selected", "true");
           const targetPanel = document.querySelector(button.dataset.tabTarget);
           if (targetPanel) targetPanel.classList.add("active");
         });
